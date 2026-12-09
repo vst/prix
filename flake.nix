@@ -67,6 +67,7 @@
               thisHaskell.haskell-language-server
               thisHaskell.hlint
               thisHaskell.hpack
+              thisHaskell.stan
               thisHaskell.weeder
 
               ## Our development scripts:
