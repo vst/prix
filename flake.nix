@@ -2,7 +2,7 @@
   description = "prix - Value-First Work Planning";
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
     flake-parts.url = "github:hercules-ci/flake-parts";
   };
 
@@ -67,6 +67,7 @@
               thisHaskell.haskell-language-server
               thisHaskell.hlint
               thisHaskell.hpack
+              thisHaskell.stan
               thisHaskell.weeder
 
               ## Our development scripts:
